@@ -231,6 +231,8 @@ Output:
 <img width="543" height="732" alt="image" src="https://github.com/user-attachments/assets/edd3f52f-06b5-43a2-8b24-2be002e16409" />
 <img width="345" height="452" alt="image" src="https://github.com/user-attachments/assets/f0c04289-3ec7-48d6-9404-86cf518f1807" />
 <img width="341" height="255" alt="image" src="https://github.com/user-attachments/assets/4b69569c-ca21-404a-a8c1-0166c9d84956" />
+<img width="557" height="653" alt="image" src="https://github.com/user-attachments/assets/dc0dcd50-c233-4969-b9d6-e53262096806" />
+
 
 RESULT :
 Thus, the C program for implementing the Playfair Cipher was successfully written and executed. The program generated the 5×5 key table, processed the plaintext into valid diagrams, and correctly applied the Playfair encryption rules to produce the cipher text. It also successfully decrypted the cipher text back to the original message, verifying the correctness of the implementation.
